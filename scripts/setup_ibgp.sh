@@ -4,7 +4,7 @@ set -euo pipefail
 
 # ===== 配置区域 =====
 SELF_ID="${SELF_ID:-}"
-IP_TEMPLATE="2406:840:e300:ffee:3397::{{IDX}}"
+IP_TEMPLATE="2406:840:e300:cafe:3396::{{IDX}}"
 OUTPUT_DIR="/etc/bird/ibgp"
 LIST_FILE="/etc/bird/config/ibgp.list"
 ASN=150184
