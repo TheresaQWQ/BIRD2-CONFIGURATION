@@ -63,3 +63,8 @@
 10,9
 # gb-mse-ixvm -> de-fra-free
 10,7
+
+# nz-akl-mdixvm -> sg-sgp-vultr
+13,15
+# nz-akl-mdixvm -> cn-hkg-skywolf1
+13,2
