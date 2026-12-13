@@ -96,8 +96,8 @@ calculate_network_quality() {
 
 # 自动检测 SELF_ID (基于 IP 地址最后一段)
 auto_detect_self_id() {
-  local target_interface="owonet"
-  local ip_prefix="6.33.97."
+  local target_interface="fox0"
+  local ip_prefix="6.33.96."
   local found_id=""
 
   # 使用 ip addr 直接从指定网卡获取匹配前缀的 IPv4 地址
